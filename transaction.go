@@ -136,7 +136,8 @@ type CompiledInstruction struct {
 	Accounts []uint16 `json:"accounts"`
 
 	// The program input data encoded in a base-58 string.
-	Data Base58 `json:"data"`
+	Data        Base58 `json:"data"`
+	StackHeight uint16 `json:"stackHeight"`
 }
 
 func (ci *CompiledInstruction) ResolveInstructionAccounts(message *Message) ([]*AccountMeta, error) {
